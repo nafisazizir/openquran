@@ -1,0 +1,22 @@
+{
+  "name": "openquran",
+  "type": "module",
+  "bin": {
+    "openquran": "./src/index.tsx"
+  },
+  "scripts": {
+    "dev": "bun run src/index.tsx"
+  },
+  "dependencies": {
+    "@clack/prompts": "^1.0.1",
+    "ink": "^6.8.0",
+    "react": "^19.2.4"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/react": "^19.2.14"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
